@@ -1,5 +1,7 @@
 # Minimum Vertex Cover — Fast Exact Graph Kernel
 
+![make.fun](https://make.fun/badge/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd.svg)
+
 Exact minimum vertex cover sizes for batches of up to 64 undirected
 graphs (N <= 40), in pure Python 3 standard library.
 
